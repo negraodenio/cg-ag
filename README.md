@@ -116,7 +116,7 @@ It defines what every AI agent in production **must** satisfy:
 - Detects 16+ AI frameworks + MCP servers + .claude/ + Cursor agents
 - Scores every agent against all 12 CG-AG controls
 - Generates Board Reports (AI Act, DORA, ISO 42001)
-- [Try it: codeguard.eu](https://codeguard.eu)
+- [Try it: code-guard.eu](https://code-guard.eu)
 
 ---
 
@@ -138,4 +138,4 @@ CG-AG Framework is licensed under **Creative Commons Attribution 4.0 Internation
 
 You are free to use, share, and adapt this framework — even commercially — as long as you give appropriate credit.
 
-© 2024 CodeGuard · [codeguard.eu](https://codeguard.eu)
+© 2024 CodeGuard · [code-guard.eu](https://code-guard.eu)

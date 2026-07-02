@@ -292,4 +292,4 @@ A passing status requires: `passed` (verified) or `waived` (exception documented
 
 ---
 
-*CG-AG Framework v1.0 · CC BY 4.0 · codeguard.eu*
+*CG-AG Framework v1.0 · CC BY 4.0 · code-guard.eu*
